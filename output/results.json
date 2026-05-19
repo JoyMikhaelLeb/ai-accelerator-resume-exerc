@@ -1,0 +1,760 @@
+{
+  "candidates": [
+    {
+      "profile": {
+        "name": "Carol Nakamura",
+        "years_experience": 9.0,
+        "skills": [
+          "Go",
+          "Python",
+          "PostgreSQL",
+          "Kafka",
+          "gRPC",
+          "Terraform",
+          "Kubernetes",
+          "Stripe APIs",
+          "PCI DSS",
+          "SOC 2"
+        ],
+        "past_roles": [
+          {
+            "title": "Senior Engineer",
+            "company": "Stripe",
+            "duration_months": 72,
+            "description": "Worked on the Issuing product. Designed and shipped the card-authorization service in Go. Heavy use of Kafka for fan-out and at-least-once delivery. Weekly on-call for Issuing. Co-authored the team's idempotency spec."
+          },
+          {
+            "title": "Engineer",
+            "company": "Braintree",
+            "duration_months": 36,
+            "description": "Built merchant onboarding flows. PostgreSQL schema owner for the vault service. Shipped the first internal Terraform module for the vault."
+          },
+          {
+            "title": "Software Engineer",
+            "company": "Amazon Payments",
+            "duration_months": 12,
+            "description": "Contributed to the refund pipeline. First exposure to PCI DSS compliance."
+          }
+        ],
+        "education": [
+          "MS Computer Science, Carnegie Mellon, 2015",
+          "BS Mathematics, UIUC, 2013"
+        ],
+        "raw_summary": "Senior payments engineer with 9 years of experience, including 5 years at Stripe. Expert in Go, production PostgreSQL at scale, and distributed-systems patterns. Mentored seven engineers through promotion."
+      },
+      "skills_match": {
+        "score": 98,
+        "reasoning": "Carol possesses every required skill (Go, Python, PostgreSQL, gRPC, distributed-systems patterns like idempotency and at-least-once delivery) and nearly every nice-to-have (Kafka, Terraform, Kubernetes, Stripe APIs, PCI DSS, SOC 2), leaving virtually no skill gaps."
+      },
+      "experience_match": {
+        "score": 97,
+        "reasoning": "With 9 years of professional backend engineering experience \u2014 including 6 years as a Senior Engineer at Stripe in a transactional payments domain \u2014 Carol significantly exceeds the 5+ year requirement and arrives at exactly the right seniority level."
+      },
+      "role_relevance": {
+        "score": 99,
+        "reasoning": "Carol's past roles map almost perfectly to the JD: she designed a card-authorization service at Stripe (auth/capture flows), owned PostgreSQL schemas at Braintree (ledger/vault), contributed to a refund pipeline at Amazon Payments, co-authored an idempotency spec, and ran weekly on-call \u2014 mirroring every core responsibility in the posting."
+      },
+      "overall_fit": {
+        "score": 98,
+        "reasoning": "Carol is an exceptional match: she brings deep, directly relevant payments-platform engineering experience across multiple top-tier fintech companies, covers all required and nice-to-have skills, and has a proven track record of mentoring engineers \u2014 aligning with the role's quality-bar and leadership expectations."
+      },
+      "reasoning": "Carol Nakamura is as close to an ideal candidate as one could expect: nine years of backend engineering experience concentrated in payments infrastructure (Stripe Issuing, Braintree vault, Amazon Payments refunds) maps directly to every stated responsibility and requirement. The only conceivable gap is exposure to ACH/bank-network rails beyond card networks, but her breadth otherwise makes her a top-tier hire.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No explicit exposure to ACH or bank-transfer rails (experience is card-network focused via Stripe and Braintree)."
+        }
+      ],
+      "source_file": "carol_nakamura.pdf"
+    },
+    {
+      "profile": {
+        "name": "Eve Jansson",
+        "years_experience": 11.0,
+        "skills": [
+          "Go",
+          "PostgreSQL",
+          "Kafka",
+          "gRPC",
+          "Terraform",
+          "Kubernetes",
+          "card networks",
+          "ACH",
+          "SOC 2",
+          "PCI DSS"
+        ],
+        "past_roles": [
+          {
+            "title": "Staff Engineer",
+            "company": "NordCore Payments",
+            "duration_months": 74,
+            "description": "Own the auth-and-capture service (2M transactions/day). Shipped the migration from synchronous capture to an event-driven model on Kafka. Rewrote the idempotency layer to handle multi-region deployments. On-call lead; wrote the team's incident-response runbook."
+          },
+          {
+            "title": "Senior Engineer",
+            "company": "Klarna",
+            "duration_months": 48,
+            "description": "Worked on merchant integrations for the pay-later product. Go and PostgreSQL. Built the reconciliation pipeline with the finance team."
+          },
+          {
+            "title": "Engineer",
+            "company": "SEB Bank",
+            "duration_months": 24,
+            "description": "Built internal tooling for the corporate banking team in Java. Moved to Go for green-field work in 2014."
+          }
+        ],
+        "education": [
+          "MSc Computer Science, KTH Royal Institute of Technology, 2013"
+        ],
+        "raw_summary": "Staff backend engineer with 11 years of experience building high-throughput Go services at banks and payment processors. Ran the on-call rotation for the core auth-and-capture service at my current company for three years."
+      },
+      "skills_match": {
+        "score": 98,
+        "reasoning": "Eve covers virtually every required and nice-to-have skill: Go (primary), PostgreSQL, gRPC, idempotency/distributed-systems fundamentals, Kafka, Terraform, Kubernetes, card networks, ACH, PCI DSS, and SOC 2 \u2014 leaving almost no gaps."
+      },
+      "experience_match": {
+        "score": 97,
+        "reasoning": "11 years of professional backend experience, with 6+ years at the Staff/Senior level specifically in payments and banking \u2014 well above the 5-year floor and directly matched in seniority."
+      },
+      "role_relevance": {
+        "score": 99,
+        "reasoning": "Eve's current role at NordCore Payments is essentially the same job: owning auth-and-capture at 2M transactions/day, shipping event-driven payment flows on Kafka, rewriting the idempotency layer for multi-region, and leading on-call \u2014 mirroring every core responsibility in the JD."
+      },
+      "overall_fit": {
+        "score": 98,
+        "reasoning": "Eve is an exceptionally strong match \u2014 her background is a direct-hit alignment with the role's domain, stack, and seniority expectations, with all required skills and nearly every nice-to-have covered."
+      },
+      "reasoning": "Eve Jansson is one of the strongest possible matches for this role, having spent the last six-plus years building and operating the exact class of systems (auth, capture, reconciliation, idempotency, event-driven pipelines) at payment-focused companies using the exact stack (Go, PostgreSQL, Kafka, gRPC, Kubernetes, Terraform). The only marginal gap is explicit mentorship experience, which is a nice-to-have and may simply be unlisted rather than absent given her Staff-level tenure.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No explicit mention of mentoring mid-level engineers, which is a listed nice-to-have responsibility (raising the quality bar through mentorship)."
+        }
+      ],
+      "source_file": "eve_jansson.pdf"
+    },
+    {
+      "profile": {
+        "name": "Alice Chen",
+        "years_experience": 8.0,
+        "skills": [
+          "Python",
+          "Go",
+          "PostgreSQL",
+          "Kafka",
+          "gRPC",
+          "REST",
+          "Terraform",
+          "Kubernetes",
+          "Stripe",
+          "PCI DSS"
+        ],
+        "past_roles": [
+          {
+            "title": "Staff Engineer",
+            "company": "Paywell Inc.",
+            "duration_months": 48,
+            "description": "Led the rebuild of the merchant settlement pipeline serving 12k merchants. Designed idempotent refund and capture APIs used by internal and partner teams. Mentored three mid-level engineers. Primary on-call for the payments service; wrote and ran postmortems for two sev-1 incidents."
+          },
+          {
+            "title": "Senior Engineer",
+            "company": "Fintrail",
+            "duration_months": 36,
+            "description": "Built the ACH origination service from scratch in Python. Worked directly with Stripe and Adyen integrations. Deep PostgreSQL schema work, including partitioning and index tuning on the transactions table."
+          },
+          {
+            "title": "Backend Engineer",
+            "company": "Contoso Bank",
+            "duration_months": 24,
+            "description": "Owned the core double-entry ledger service. Migrated from at-most-once to at-least-once delivery with idempotency keys."
+          }
+        ],
+        "education": [
+          "BS Computer Science, University of Waterloo, 2016"
+        ],
+        "raw_summary": "Senior backend engineer with 8 years of experience building large-scale payment and ledger systems. Python and Go in production, deep PostgreSQL comfort, and on-call ownership of revenue-critical services."
+      },
+      "skills_match": {
+        "score": 98,
+        "reasoning": "Alice possesses every required skill (Python, Go, PostgreSQL, gRPC, REST) plus nearly every nice-to-have (Kafka, Terraform, Kubernetes, Stripe, PCI DSS), leaving only Kinesis/Pub/Sub and SOC 2 unchecked."
+      },
+      "experience_match": {
+        "score": 97,
+        "reasoning": "With 8 years of professional backend engineering \u2014 all in payments, ledger, and banking domains \u2014 Alice comfortably exceeds the 5+ year requirement and has operated at Staff Engineer seniority."
+      },
+      "role_relevance": {
+        "score": 99,
+        "reasoning": "Her past roles map almost perfectly to the JD: she has rebuilt merchant settlement pipelines, designed idempotent refund/capture APIs, built ACH origination services, integrated Stripe and Adyen, owned a double-entry ledger, run sev-1 postmortems, and mentored mid-level engineers \u2014 all core responsibilities of this role."
+      },
+      "overall_fit": {
+        "score": 97,
+        "reasoning": "Alice Chen is an exceptionally strong match for this role. Her 8 years of hands-on payments and ledger engineering, combined with full-stack coverage of the required and nice-to-have skills, operational maturity, and mentorship track record, make her a near-ideal candidate with virtually no meaningful gaps."
+      },
+      "reasoning": "Alice's career has been spent building exactly the systems this role demands \u2014 merchant settlement, idempotent payment APIs, ACH, double-entry ledger, and on-call ownership of revenue-critical services. She brings every required technical skill plus most nice-to-haves, and has already operated at a scope (Staff Engineer, 12k merchants) that exceeds the seniority level being hired for.",
+      "gaps": [
+        {
+          "category": "skill",
+          "detail": "No listed experience with event streaming platforms beyond Kafka (Kinesis or Pub/Sub not mentioned, though Kafka covers the core need)."
+        },
+        {
+          "category": "skill",
+          "detail": "No explicit SOC 2 exposure listed (PCI DSS is present, but SOC 2 is a separate compliance regime called out as nice-to-have)."
+        }
+      ],
+      "source_file": "alice_chen.pdf"
+    },
+    {
+      "profile": {
+        "name": "Julia Santos",
+        "years_experience": 11.0,
+        "skills": [
+          "Go",
+          "Java",
+          "PostgreSQL",
+          "Kafka",
+          "gRPC",
+          "REST",
+          "Terraform",
+          "Kubernetes",
+          "Visa/MC networks",
+          "PCI DSS",
+          "SOC 2",
+          "ACH"
+        ],
+        "past_roles": [
+          {
+            "title": "Principal Engineer",
+            "company": "MercadoPago",
+            "duration_months": 48,
+            "description": "Led the re-architecture of the payment gateway from a monolith to event-driven microservices. Owns the authorization and capture services handling 5M daily transactions. Designed the idempotency framework used across all payment services. Mentored a team of 5 engineers."
+          },
+          {
+            "title": "Senior Engineer",
+            "company": "MercadoPago",
+            "duration_months": 24,
+            "description": "Built the reconciliation service matching settlements from Visa and Mastercard with internal ledger entries. Go and PostgreSQL. Implemented PCI DSS controls for the card vault."
+          },
+          {
+            "title": "Backend Engineer",
+            "company": "Globant",
+            "duration_months": 36,
+            "description": "Worked on banking integrations for enterprise clients. Built REST APIs in Java, later migrated key services to Go."
+          },
+          {
+            "title": "Software Developer",
+            "company": "Globant",
+            "duration_months": 24,
+            "description": "General backend development in Java. Built internal tools and batch processing jobs."
+          }
+        ],
+        "education": [
+          "BS Computer Science, University of Sao Paulo, 2014"
+        ],
+        "raw_summary": "Backend engineer with 10 years of experience, last 6 in payments. Led the migration of a legacy payment gateway to a modern microservices architecture. Expert in Go and PostgreSQL with deep card network knowledge."
+      },
+      "skills_match": {
+        "score": 97,
+        "reasoning": "Julia's skills are an exceptional match \u2014 she brings Go, PostgreSQL, gRPC, REST, Kafka, Kubernetes, Terraform, PCI DSS, SOC 2, ACH, and direct Visa/MC card network experience, covering virtually every required and nice-to-have skill in the JD."
+      },
+      "experience_match": {
+        "score": 96,
+        "reasoning": "With 11 years of total experience and 6+ years specifically in payments (at MercadoPago), Julia substantially exceeds the 5-year requirement and brings senior-to-principal level seniority directly aligned with the role's scope."
+      },
+      "role_relevance": {
+        "score": 98,
+        "reasoning": "Julia's past roles map almost perfectly to the JD \u2014 she has owned authorization, capture, and reconciliation services at scale (5M daily transactions), designed an idempotency framework, implemented PCI DSS controls, and led microservices architecture migrations, all core to this payments platform role."
+      },
+      "overall_fit": {
+        "score": 97,
+        "reasoning": "Julia is an outstanding candidate for this Senior Backend Engineer \u2014 Payments Platform role. Her deep, hands-on expertise in every major technical domain (Go, PostgreSQL, Kafka, gRPC, card networks, PCI DSS) combined with her direct ownership of high-scale payment flows and mentorship track record make her a near-perfect fit who could add immediate, senior-level value from day one."
+      },
+      "reasoning": "Julia brings 11 years of backend experience, with the last 6 years spent building and owning production payment systems at MercadoPago at significant scale, covering auth, capture, reconciliation, idempotency, and compliance \u2014 the exact responsibilities called out in the JD. Her technical skill set covers nearly every required and nice-to-have item in the job description with no meaningful gaps, making her an exceptionally strong match for this role.",
+      "gaps": [],
+      "source_file": "julia_santos.pdf"
+    },
+    {
+      "profile": {
+        "name": "Fatima Al-Rashid",
+        "years_experience": 6.0,
+        "skills": [
+          "Python",
+          "Go",
+          "PostgreSQL",
+          "Kafka",
+          "REST",
+          "Docker",
+          "Kubernetes",
+          "Adyen",
+          "Stripe",
+          "Redis",
+          "Datadog"
+        ],
+        "past_roles": [
+          {
+            "title": "Senior Backend Engineer",
+            "company": "PayStream",
+            "duration_months": 36,
+            "description": "Owns the merchant payout service processing $50M daily. Migrated the settlement engine from batch to near-real-time using Kafka Streams. Implemented circuit breakers and retry logic for downstream payment provider calls. On-call for the payouts squad."
+          },
+          {
+            "title": "Backend Engineer",
+            "company": "PayStream",
+            "duration_months": 24,
+            "description": "Built the refund automation service in Python. Integrated with Adyen and PayPal APIs. Designed PostgreSQL schemas for the dispute tracking system."
+          },
+          {
+            "title": "Junior Developer",
+            "company": "TechBridge Solutions",
+            "duration_months": 24,
+            "description": "Full-stack work on a Django invoicing app. First exposure to Stripe and payment integrations. Wrote REST APIs consumed by mobile clients."
+          }
+        ],
+        "education": [
+          "BS Computer Engineering, American University of Beirut, 2018"
+        ],
+        "raw_summary": "Backend engineer with 6 years of experience in fintech. Built and maintained payment processing services handling millions of transactions daily. Strong Python background with growing Go expertise."
+      },
+      "skills_match": {
+        "score": 95,
+        "reasoning": "Fatima has direct matches on nearly every required and nice-to-have skill: Python, Go, PostgreSQL, REST, Kafka, Kubernetes, Adyen, and Stripe \u2014 covering all required technical skills and most of the nice-to-haves."
+      },
+      "experience_match": {
+        "score": 92,
+        "reasoning": "With 6 years of professional experience including 3 years at the senior level owning a $50M/day payout service, she meets and slightly exceeds the 5+ year requirement at the right seniority level."
+      },
+      "role_relevance": {
+        "score": 97,
+        "reasoning": "Her past roles map almost exactly to the JD \u2014 she has directly built refund automation, settlement engines, merchant payout services, circuit breakers, and payment provider integrations (Adyen, Stripe) in a fintech/payments domain, and has on-call experience."
+      },
+      "overall_fit": {
+        "score": 94,
+        "reasoning": "Fatima is an exceptionally strong match for this role \u2014 her fintech background, payment rail experience, distributed systems expertise, and operational maturity align tightly with every core requirement. The only minor gaps are around formal compliance exposure (PCI DSS/SOC 2) and explicit mentorship experience, neither of which is a dealbreaker."
+      },
+      "reasoning": "Fatima's 6-year fintech career, entirely focused on payment systems, maps almost perfectly to the responsibilities and requirements of this Senior Backend Engineer \u2013 Payments Platform role. Her hands-on experience with payment rails (Adyen, Stripe), Kafka-based real-time processing, PostgreSQL schema design, circuit breakers, and on-call ownership make her a rare, near-ideal candidate with very few gaps to address.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No explicit mention of compliance exposure (PCI DSS or SOC 2), which is a nice-to-have for a payments platform role."
+        },
+        {
+          "category": "experience",
+          "detail": "No explicit mention of mentoring mid-level engineers, though her senior tenure implies some leadership capacity."
+        },
+        {
+          "category": "skill",
+          "detail": "Go is described as 'growing expertise' rather than production-proven at scale; the JD requires strong Go OR Python in production (Python is clearly covered, so low risk)."
+        }
+      ],
+      "source_file": "fatima_al_rashid.pdf"
+    },
+    {
+      "profile": {
+        "name": "Hannah Kim",
+        "years_experience": 7.0,
+        "skills": [
+          "Python",
+          "PostgreSQL",
+          "Kafka",
+          "REST",
+          "gRPC",
+          "Stripe Billing",
+          "Redis",
+          "Docker",
+          "Terraform",
+          "AWS"
+        ],
+        "past_roles": [
+          {
+            "title": "Senior Engineer",
+            "company": "BillFlow",
+            "duration_months": 48,
+            "description": "Designed the usage-based billing engine processing 500M metering events per month. Built idempotent charge creation APIs used by 3 internal teams. PostgreSQL partitioning and query optimization for the invoices table. Mentored two junior engineers."
+          },
+          {
+            "title": "Backend Engineer",
+            "company": "BillFlow",
+            "duration_months": 24,
+            "description": "Built the subscription lifecycle service. Integrated with Stripe Billing for recurring charges. Implemented webhook handlers for payment status updates with at-least-once delivery guarantees."
+          },
+          {
+            "title": "Software Engineer",
+            "company": "DataWorks",
+            "duration_months": 24,
+            "description": "Built data pipeline services in Python. REST API development with Flask. Basic PostgreSQL schema design."
+          }
+        ],
+        "education": [
+          "MS Computer Science, Georgia Tech, 2017",
+          "BS Computer Science, Seoul National University, 2015"
+        ],
+        "raw_summary": "Senior backend engineer with 7 years of experience building billing and subscription systems. Deep Python expertise with production PostgreSQL and event-driven architecture experience."
+      },
+      "skills_match": {
+        "score": 88,
+        "reasoning": "Hannah's skills directly cover the core requirements \u2014 Python, PostgreSQL, REST, gRPC, Kafka, and Terraform \u2014 plus Stripe Billing as a payment rail; the only notable absences are Go and explicit Kubernetes experience."
+      },
+      "experience_match": {
+        "score": 92,
+        "reasoning": "7 years of professional backend engineering exceeds the 5-year minimum, with 4 of those years at senior level owning high-scale transactional systems in a directly analogous domain (billing/payments)."
+      },
+      "role_relevance": {
+        "score": 90,
+        "reasoning": "Her BillFlow roles map almost perfectly to the JD \u2014 idempotent charge APIs, Stripe Billing integration, at-least-once webhook delivery, PostgreSQL optimization at scale, and mentoring \u2014 all core responsibilities of this payments platform role."
+      },
+      "overall_fit": {
+        "score": 90,
+        "reasoning": "Hannah is an exceptionally strong match for this role: her billing/subscription background is essentially a direct analogue to a payments platform, and she already demonstrates the distributed-systems fundamentals, production database expertise, and Stripe integration experience the JD prioritizes. The only meaningful gaps are the absence of Go and Kubernetes, which are nice-to-haves rather than hard requirements."
+      },
+      "reasoning": "Hannah's 7-year career has been spent almost entirely building transactional billing and subscription systems at scale, making her domain experience highly transferable to a payments platform. Her technical stack (Python, PostgreSQL, Kafka, gRPC, Stripe, Terraform) aligns with nearly every required and preferred skill in the JD, and her demonstrated ownership of idempotency, at-least-once delivery, and query optimization shows the operational maturity the role demands.",
+      "gaps": [
+        {
+          "category": "skill",
+          "detail": "No Go experience listed \u2014 the JD requires strong Python OR Go, so this isn't blocking, but Go proficiency would broaden her ability to contribute if the team's primary language is Go."
+        },
+        {
+          "category": "skill",
+          "detail": "No Kubernetes experience mentioned, which is a listed nice-to-have and common in modern payments infrastructure."
+        },
+        {
+          "category": "experience",
+          "detail": "No explicit mention of payment rails beyond Stripe Billing (e.g., ACH, card network integrations, Adyen), or compliance regimes such as PCI DSS or SOC 2."
+        }
+      ],
+      "source_file": "hannah_kim.pdf"
+    },
+    {
+      "profile": {
+        "name": "Bob Patel",
+        "years_experience": 4.0,
+        "skills": [
+          "Python",
+          "PostgreSQL",
+          "Redis",
+          "Docker",
+          "basic Kubernetes"
+        ],
+        "past_roles": [
+          {
+            "title": "Backend Engineer",
+            "company": "ShopNexus",
+            "duration_months": 48,
+            "description": "Built internal tools for the merchandising team. Owned a Python service that computed daily product rollups. Participated in on-call for the internal tools group."
+          },
+          {
+            "title": "Junior Backend Engineer",
+            "company": "ShopNexus",
+            "duration_months": 12,
+            "description": "Worked on the catalog import pipeline. Wrote ETL jobs in Python."
+          }
+        ],
+        "education": [
+          "BS Computer Science, SUNY Buffalo, 2020"
+        ],
+        "raw_summary": "Mid-level backend engineer with 4 years of experience building internal web services at a large e-commerce company. Comfortable in Python and interested in moving to a payments role."
+      },
+      "skills_match": {
+        "score": 42,
+        "reasoning": "Bob has Python and PostgreSQL, which are core requirements, plus Redis and Docker, but lacks gRPC/REST API ownership at scale, event streaming (Kafka/Kinesis), Terraform/IaC, and any payments-specific skills (Stripe, Adyen, card networks, PCI DSS)."
+      },
+      "experience_match": {
+        "score": 35,
+        "reasoning": "Bob has 4 years of experience (just under the 5-year minimum) and his seniority is solidly mid-level \u2014 his roles were as 'Backend Engineer' and 'Junior Backend Engineer' on internal tooling, not the senior-level, high-stakes transactional systems this role demands."
+      },
+      "role_relevance": {
+        "score": 20,
+        "reasoning": "Bob's work has been exclusively on internal e-commerce tools (product rollups, catalog ETL, merchandising pipelines) \u2014 none of which involved transactional payment flows, ledger systems, multi-team API contracts, reconciliation, or the reliability and compliance requirements central to this payments platform role."
+      },
+      "overall_fit": {
+        "score": 25,
+        "reasoning": "Bob is a promising mid-level Python engineer with a genuine interest in payments, but he falls short on seniority, domain expertise, and nearly all of the nice-to-have qualifications that would make a candidate competitive for this role. Significant upskilling in payments infrastructure, distributed systems, and production ownership of critical services would be needed before he'd be ready for this position."
+      },
+      "reasoning": "Bob is a mid-level backend engineer whose experience is scoped entirely to internal tooling at a single e-commerce company, with no exposure to the transactional, high-availability payment systems this role is built around. While his Python and PostgreSQL skills provide a foundation, he lacks the seniority, distributed-systems depth, payments domain knowledge, and production ownership scale that a Senior Backend Engineer on a payments platform requires.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "Only 4 years of total experience vs. the 5+ year minimum required, and no senior-level scope or title."
+        },
+        {
+          "category": "experience",
+          "detail": "Zero experience with transactional systems (payments, banking, ledger, billing) \u2014 all past work is internal e-commerce tooling."
+        },
+        {
+          "category": "skill",
+          "detail": "No demonstrated experience designing or owning REST or gRPC APIs consumed by other teams at scale."
+        },
+        {
+          "category": "skill",
+          "detail": "No event streaming experience (Kafka, Kinesis, Pub/Sub) required for payments platform reliability patterns."
+        },
+        {
+          "category": "skill",
+          "detail": "No exposure to distributed-systems patterns critical for payments: idempotency, at-least-once delivery, circuit breakers, eventual consistency."
+        },
+        {
+          "category": "skill",
+          "detail": "No experience with payment rails (Stripe, Adyen, ACH, card networks) or compliance regimes (PCI DSS, SOC 2)."
+        },
+        {
+          "category": "skill",
+          "detail": "No Terraform or infrastructure-as-code experience; only basic Kubernetes listed."
+        },
+        {
+          "category": "experience",
+          "detail": "No evidence of writing postmortems or owning production incidents for critical, customer-facing services."
+        }
+      ],
+      "source_file": "bob_patel.pdf"
+    },
+    {
+      "profile": {
+        "name": "David Okonkwo",
+        "years_experience": 6.0,
+        "skills": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "Python",
+          "PostgreSQL",
+          "Stripe Checkout"
+        ],
+        "past_roles": [
+          {
+            "title": "Senior Full-Stack Engineer",
+            "company": "Glimmer Media",
+            "duration_months": 60,
+            "description": "Led the rewrite of the subscriptions UI in React. On the backend, wrote Node.js services for the content recommendation API. Some exposure to Stripe Checkout integrations."
+          },
+          {
+            "title": "Full-Stack Engineer",
+            "company": "Vista Publishing",
+            "duration_months": 24,
+            "description": "Built the paywall feature using Stripe Checkout. Mostly frontend work with a thin Node.js BFF layer."
+          }
+        ],
+        "education": [
+          "BS Software Engineering, University of Lagos, 2018"
+        ],
+        "raw_summary": "Frontend-leaning full-stack engineer with 6 years of experience. Most of my backend work has been in Node.js for consumer-facing product features, not transactional systems."
+      },
+      "skills_match": {
+        "score": 28,
+        "reasoning": "David has Python and PostgreSQL (both required) but lacks Go, gRPC, and any distributed-systems skills (idempotency, retries, Kafka, circuit breakers); his Stripe exposure is limited to Checkout integrations rather than core payment rails."
+      },
+      "experience_match": {
+        "score": 35,
+        "reasoning": "While David has 6 years of total experience meeting the tenure threshold, his self-described backend work is thin Node.js BFF layers and consumer product features \u2014 not the transactional, payment-platform engineering the JD requires at a senior level."
+      },
+      "role_relevance": {
+        "score": 20,
+        "reasoning": "His past roles are primarily frontend (React/TypeScript) or lightweight full-stack at media/publishing companies, with no ownership of payment flows like auth, capture, refund, or reconciliation, and no mention of incidents, postmortems, or on-call ownership."
+      },
+      "overall_fit": {
+        "score": 22,
+        "reasoning": "David is a frontend-leaning engineer whose backend exposure is incidental rather than foundational; he does not have the transactional systems depth, distributed-systems knowledge, or operational maturity this payments platform role demands."
+      },
+      "reasoning": "David's skill set and experience are predominantly frontend and consumer-product focused, which diverges significantly from the core requirements of owning and operating high-reliability payment flows. Despite meeting the years-of-experience bar on paper, the substance of his backend work is too shallow and the domain mismatch too large to make him a viable candidate for this senior payments platform role.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No experience designing or operating transactional systems (payments, ledger, billing, reconciliation) \u2014 self-described as 'not transactional systems'."
+        },
+        {
+          "category": "skill",
+          "detail": "No demonstrated knowledge of distributed-systems fundamentals: idempotency, retries, at-least-once delivery, circuit breakers, or eventual consistency."
+        },
+        {
+          "category": "skill",
+          "detail": "No production Go experience; Python listed as a skill but not evidenced in production backend services."
+        },
+        {
+          "category": "experience",
+          "detail": "No evidence of production operational maturity: no incident ownership, postmortems, or on-call responsibility mentioned."
+        },
+        {
+          "category": "skill",
+          "detail": "No experience with event streaming (Kafka, Kinesis, Pub/Sub)."
+        },
+        {
+          "category": "skill",
+          "detail": "No Kubernetes or infrastructure-as-code (Terraform) experience."
+        },
+        {
+          "category": "experience",
+          "detail": "No exposure to compliance regimes such as PCI DSS or SOC 2."
+        }
+      ],
+      "source_file": "david_okonkwo.pdf"
+    },
+    {
+      "profile": {
+        "name": "George Martinez",
+        "years_experience": 7.0,
+        "skills": [
+          "Terraform",
+          "Kubernetes",
+          "AWS",
+          "Docker",
+          "Python",
+          "Bash",
+          "PostgreSQL (ops)",
+          "Kafka (ops)",
+          "Grafana",
+          "Datadog",
+          "PagerDuty"
+        ],
+        "past_roles": [
+          {
+            "title": "Senior DevOps Engineer",
+            "company": "CloudScale",
+            "duration_months": 48,
+            "description": "Managed Kubernetes clusters running 200+ microservices. Built Terraform modules for AWS infrastructure. Set up CI/CD pipelines with GitHub Actions. Handled incident response and wrote postmortems."
+          },
+          {
+            "title": "DevOps Engineer",
+            "company": "CloudScale",
+            "duration_months": 24,
+            "description": "Maintained monitoring dashboards in Grafana and Datadog. Managed PostgreSQL RDS instances including backup and failover configuration."
+          },
+          {
+            "title": "Systems Administrator",
+            "company": "NetOps Corp",
+            "duration_months": 24,
+            "description": "Linux server administration. Wrote automation scripts in Python and Bash."
+          }
+        ],
+        "education": [
+          "BS Information Technology, University of Texas at Austin, 2017"
+        ],
+        "raw_summary": "DevOps engineer with 7 years of experience. Strong infrastructure background but limited application-level backend development. Looking to transition into a backend engineering role."
+      },
+      "skills_match": {
+        "score": 32,
+        "reasoning": "George has strong overlap on infrastructure-adjacent skills (Terraform, Kubernetes, AWS, Kafka, PostgreSQL ops, Grafana, Datadog) but lacks the core backend engineering skills required: he has no demonstrated production experience writing backend services in Python or Go, designing schemas, building REST/gRPC APIs, or implementing distributed-systems patterns like idempotency and circuit breakers."
+      },
+      "experience_match": {
+        "score": 30,
+        "reasoning": "While George has 7 years of total experience \u2014 exceeding the 5-year minimum \u2014 all of it is in DevOps/SRE/SysAdmin roles, not backend software engineering; the JD specifically requires 5+ years of professional backend engineering experience building transactional systems, which he does not have."
+      },
+      "role_relevance": {
+        "score": 15,
+        "reasoning": "George's past roles (Senior DevOps Engineer, DevOps Engineer, Systems Administrator) are fundamentally operations and infrastructure focused, with no overlap in designing and implementing payment flows, building APIs other teams depend on, or owning application-level transactional services in a payments or fintech domain."
+      },
+      "overall_fit": {
+        "score": 20,
+        "reasoning": "George is a strong infrastructure and DevOps professional, but this role requires a senior backend engineer who designs, codes, and ships payment services \u2014 a fundamentally different discipline. His own summary acknowledges he is looking to transition into backend engineering, indicating he is not yet qualified for a senior-level position in this domain."
+      },
+      "reasoning": "George brings valuable infrastructure expertise (Kubernetes, Terraform, Kafka ops, incident response) that would complement a payments backend team, but he has not demonstrated the core competency the role demands: designing and implementing production backend services, APIs, and transactional logic in Python or Go. Hiring him into this senior role would require a significant and risky level-set given he is self-described as seeking a transition into backend engineering.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No professional experience designing or implementing backend application services (REST/gRPC APIs, service logic) in Python or Go \u2014 required at a senior level for 5+ years."
+        },
+        {
+          "category": "experience",
+          "detail": "No experience building or owning transactional systems (payments, billing, ledger, banking) as a software engineer."
+        },
+        {
+          "category": "skill",
+          "detail": "No demonstrated use of PostgreSQL at the schema design, index optimization, or transaction isolation level \u2014 only operational/DBA-style management (backups, failover)."
+        },
+        {
+          "category": "skill",
+          "detail": "No evidence of implementing distributed-systems patterns (idempotency, retries, at-least-once delivery, circuit breakers) in application code."
+        },
+        {
+          "category": "experience",
+          "detail": "No experience with payment rails (Stripe, Adyen, ACH, card networks) or compliance regimes (PCI DSS, SOC 2)."
+        }
+      ],
+      "source_file": "george_martinez.pdf"
+    },
+    {
+      "profile": {
+        "name": "Ivan Petrov",
+        "years_experience": 6.0,
+        "skills": [
+          "Python",
+          "PostgreSQL",
+          "Kubernetes",
+          "Docker",
+          "TensorFlow",
+          "PyTorch",
+          "Spark",
+          "Airflow",
+          "scikit-learn",
+          "pandas"
+        ],
+        "past_roles": [
+          {
+            "title": "ML Engineer",
+            "company": "DataMind AI",
+            "duration_months": 36,
+            "description": "Built the feature store serving real-time predictions for fraud detection. Python and PostgreSQL for feature pipelines. Deployed models on Kubernetes."
+          },
+          {
+            "title": "ML Engineer",
+            "company": "DataMind AI",
+            "duration_months": 24,
+            "description": "Trained and deployed credit scoring models. Built batch inference pipelines using Apache Spark and Airflow."
+          },
+          {
+            "title": "Data Scientist",
+            "company": "AnalyticsPro",
+            "duration_months": 12,
+            "description": "Built dashboards and statistical models for marketing analytics. Python, pandas, scikit-learn."
+          }
+        ],
+        "education": [
+          "MS Machine Learning, ETH Zurich, 2019",
+          "BS Mathematics, Moscow State University, 2017"
+        ],
+        "raw_summary": "Machine learning engineer with 5 years of experience. Strong Python skills but focused on ML infrastructure rather than backend services or payments."
+      },
+      "skills_match": {
+        "score": 30,
+        "reasoning": "Ivan has Python, PostgreSQL, and Kubernetes (nice-to-have), but his skill set is dominated by ML frameworks (TensorFlow, PyTorch, Spark, scikit-learn, pandas) with no evidence of REST/gRPC API development, distributed-systems patterns (idempotency, circuit breakers), or event streaming (Kafka/Kinesis)."
+      },
+      "experience_match": {
+        "score": 35,
+        "reasoning": "While Ivan has 6 years of total experience, all of it is in ML engineering and data science roles \u2014 none of it is in backend service development, transactional systems, payments, billing, or ledger platforms, which is the core seniority requirement."
+      },
+      "role_relevance": {
+        "score": 15,
+        "reasoning": "Ivan's past roles (ML Engineer, Data Scientist) are oriented around model training, feature pipelines, and batch inference \u2014 fundamentally different responsibilities from designing payment flows, owning APIs, running incidents, and writing postmortems for a payments platform."
+      },
+      "overall_fit": {
+        "score": 20,
+        "reasoning": "Ivan is a capable ML engineer with a strong Python and data background, but he lacks the backend service ownership, transactional systems experience, API development, and payments domain knowledge that are central to this senior backend role. His fraud detection and credit scoring exposure is adjacent but insufficient to bridge the gap to a payments platform engineer role."
+      },
+      "reasoning": "Ivan's profile is well-suited for ML infrastructure or MLOps roles, but he has no demonstrated experience building or operating backend payment services, REST/gRPC APIs, or distributed transactional systems. The overlap with the JD is surface-level (Python, PostgreSQL, Kubernetes), while the core requirements \u2014 payments domain, service ownership, API design, incident management \u2014 are entirely absent from his background.",
+      "gaps": [
+        {
+          "category": "experience",
+          "detail": "No experience building transactional backend systems (payments, billing, ledger, or banking); all roles are ML/data-focused."
+        },
+        {
+          "category": "skill",
+          "detail": "No demonstrated REST or gRPC API design and ownership in production."
+        },
+        {
+          "category": "skill",
+          "detail": "No evidence of distributed-systems patterns: idempotency, retries, at-least-once delivery, circuit breakers."
+        },
+        {
+          "category": "experience",
+          "detail": "No production on-call ownership, incident management, or postmortem writing for backend services."
+        },
+        {
+          "category": "skill",
+          "detail": "No experience with event streaming platforms (Kafka, Kinesis, Pub/Sub)."
+        },
+        {
+          "category": "skill",
+          "detail": "No exposure to payment rails (Stripe, Adyen, ACH, card networks) or compliance regimes (PCI DSS, SOC 2)."
+        }
+      ],
+      "source_file": "ivan_petrov.pdf"
+    }
+  ],
+  "errors": []
+}
